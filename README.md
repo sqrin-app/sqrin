@@ -8,6 +8,6 @@ Sqrin gives apps like Zoom, Teams or Meet a beautiful screen with a smoothly gli
 
 <!--VERSION_START-->
 
-**Version 1.3.0-rc1 (pre-release)** · build 36 · released December 2, 2026 · [Download](https://github.com/sqrin-app/sqrin/releases/download/v1.3.0-rc1/Sqrin-1.3.0-rc1.dmg)
+**Version 1.3.0-rc2 (pre-release)** · build 37 · released December 5, 2026 · [Download](https://github.com/sqrin-app/sqrin/releases/download/v1.3.0-rc2/Sqrin-1.3.0-rc2.dmg)
 
 <!--VERSION_END-->
